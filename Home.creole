@@ -1,0 +1,3 @@
+Welcome to SUic Player Wiki!
+
+{{https://github.com/soiadmahedi/SUic-Player/blob/main/assets/suicplayer-icon-square.png|SUic Player icon}}
